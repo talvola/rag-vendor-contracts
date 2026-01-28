@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What are the payment terms?",
+    "relevant_doc_ids": []
+  },
+  {
+    "question": "What is the termination clause?",
+    "relevant_doc_ids": []
+  },
+  {
+    "question": "What are the data privacy requirements?",
+    "relevant_doc_ids": []
+  },
+  {
+    "question": "What are the liability limitations?",
+    "relevant_doc_ids": []
+  },
+  {
+    "question": "What is the contract renewal process?",
+    "relevant_doc_ids": []
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "llm_context_precision_without_reference": 0.9999999999775,
+    "faithfulness": 0.5934065934065934
+  },
+  "num_questions": 2,
+  "detailed_results": [
+    {
+      "question": "What are the payment terms in the Anthropic contract?",
+      "answer": "Based on the Anthropic contracts in the provided context, the payment terms are **Net 30**.\n\nThis information is found in both Anthropic order forms for Clarify Health Solutions, Inc., where it's explicitly stated in the contract details section.\n\n**Sources:**\n- Anthropic_AWS - Order_Form_(Clarify_Health_Solutions_Inc_an (1).pdf, Page 0\n- Anthropic_AWS - Agreement ID_agmt-cjiirofjn8ygsack3lw030a44.pdf, Page 1\n\nAdditionally, the contracts specify that any \"Upfront\" spend commitments are due and p...",
+      "num_contexts": 5,
+      "llm_context_precision_without_reference": 0.999999999975,
+      "faithfulness": 0.5714285714285714
+    },
+    {
+      "question": "What is the contract duration with Gartner?",
+      "answer": "Based on the provided context, there are two different Gartner contracts with different durations:\n\n**Contract 1 (Service Agreement #2067102 from January 2022):**\n- This appears to be a multi-year contract with annual billing\n- The payment schedule shows billing \"Upon Receipt of Signed Contract\" and then \"Dec 2022,\" suggesting at least a one-year term\n- The contract mentions it's \"non-cancelable\" and renewable upon expiration\n\n**Contract 2 (Service Order Q-00111302 from January 2024):**\n- **Dura...",
+      "num_contexts": 5,
+      "llm_context_precision_without_reference": 0.99999999998,
+      "faithfulness": 0.6153846153846154
+    }
+  ]
+}
